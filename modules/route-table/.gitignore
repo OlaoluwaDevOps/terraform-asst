@@ -1,0 +1,14 @@
+# Terraform directories and state
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+
+# SSH keys
+*.pem
+
+# OS-generated files
+.DS_Store
+Thumbs.db
